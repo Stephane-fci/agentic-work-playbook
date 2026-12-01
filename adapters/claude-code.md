@@ -28,7 +28,6 @@ Write a `CLAUDE.md` at the top of the workspace with one `@` line per boot file 
 @RULES.md
 @TOOLS.md
 @MEMORY.md
-@SKILLS.md
 ```
 
 Add one line for every other Markdown file at the top of the workspace, such as a `COMPANY.md`. Without the bridge, a top-level file with no `@` line is not loaded.

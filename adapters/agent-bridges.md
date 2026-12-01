@@ -88,7 +88,7 @@ A failed, cut or missed run posts its warning in its channel and wakes the agent
 
 ## Tested engine updates
 
-The engines' own self-updates are off. Every Sunday at 03:30 server time, the bridge installs the newest Claude Code or Codex beside the version in use and runs real test turns with it (for Codex, also a resumed conversation, a helper when helpers are on, and a compaction). Only a version that passes is used. It starts at the next daily quiet restart, at 04:30 server time, which waits until no answer is running; if the bridge does not come back up on the new version, it steps back to the one before. `agent-bridges version` shows the version in use, the one waiting, and any version left out with the reason.
+The engines' own self-updates are off. Every day at 03:30 server time by default, the bridge installs the newest Claude Code or Codex beside the version in use and runs real test turns with it (for Codex, also a resumed conversation, a helper when helpers are on, and a compaction). Only a version that passes is used. It starts at the next daily quiet restart, at 04:30 server time, which waits until no answer is running; if the bridge does not come back up on the new version, it steps back to the one before. The installer's `--update-time` changes the schedule, for example `--update-time "Sun 03:30"` for once a week; installing a new release without it brings back the daily default. `agent-bridges version` shows the version in use, the one waiting, and any version left out with the reason.
 
 A new release of the bridge itself installs the way you installed it. It never overwrites your settings, keys or workspace. The guide's own version is separate from the bridge's and the engines' versions ([update](../docs/update.md)).
 

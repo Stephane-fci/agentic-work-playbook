@@ -30,7 +30,7 @@ A fictional example, with the hashes shortened:
     { "path": "OPERATING-MODE.md", "source": "templates/root/OPERATING-MODE.md", "class": "shared", "sha256": "e1a4b2..." },
     { "path": "COMMUNICATION.md", "source": "templates/root/COMMUNICATION.md", "class": "shared", "sha256": "41d7c9..." },
     { "path": "USER.md", "source": "templates/root/USER.md", "class": "personal", "sha256": "c08e5f..." },
-    { "path": "SKILLS.md", "source": "templates/root/SKILLS.md", "class": "generated", "sha256": "77ab30..." }
+    { "path": "MEMORY.md", "source": "templates/root/MEMORY.md", "class": "generated", "sha256": "77ab30..." }
   ]
 }
 ```
@@ -43,7 +43,7 @@ Every file the guide installs belongs to one class, written `shared`, `personal`
 
 - Shared method files: WORKSPACE.md, OPERATING-MODE.md and COMMUNICATION.md, copied whole from the guide. When the local copy still matches its recorded hash, nobody edited it, and the update replaces it. When someone edited it, the update never overwrites it: it shows the guide's change next to the local edit and proposes one merged text for the person to accept or refuse.
 - Personal files: everything written for this agent and this person, such as SOUL.md, IDENTITY.md, USER.md, RULES.md, TOOLS.md, AGENTS.md, CLAUDE.md, any profile file, and all spaces, projects, skills and memory. The update never overwrites them. When a new version asks for something new in one of them, such as a new section, the agent proposes the addition and fills it from what the workspace already shows, marking unknown facts as unknown.
-- Generated files: files rebuilt from the workspace itself, such as SKILLS.md (rebuilt from the skills folder) and MEMORY.md (rebuilt every night by the nightly harvest, see [upkeep.md](upkeep.md)). The update never copies them from the guide. When a new version changes their format, the agent rebuilds them with the new rule.
+- Generated files: files rebuilt from the workspace itself, such as MEMORY.md (rebuilt every night by the nightly harvest, see [upkeep.md](upkeep.md)). The update never copies them from the guide. When a new version changes their format, the agent rebuilds them with the new rule.
 
 A file that is not in the receipt is personal.
 

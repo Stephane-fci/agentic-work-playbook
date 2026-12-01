@@ -20,8 +20,6 @@
 
 @MEMORY.md
 
-@SKILLS.md
-
 @AGENTS.md
 
 ## On Claude Code

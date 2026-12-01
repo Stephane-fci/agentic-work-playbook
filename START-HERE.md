@@ -69,10 +69,10 @@ Uses [docs/workspace.md](docs/workspace.md), [docs/boot-files.md](docs/boot-file
 3. Create the setup project `projects/agent-setup/`. Its STATE.md says which step is done and what comes next, so a new conversation can continue the setup.
 4. Create the folders that are missing. Git does not keep empty folders, so create `archives/DONE-LOG.md` and `resources/INDEX.md` now. Add `repositories/` and `dashboards/` only when there is code or a running app; when you add `repositories/`, also add the line `repositories/*/` to `.gitignore`, so each code repository keeps its own history and the workspace keeps only `repositories/INDEX.md`.
 5. Copy WORKSPACE.md, OPERATING-MODE.md and COMMUNICATION.md whole. Where the workspace has its own version, propose a merge instead ([docs/update.md](docs/update.md#three-kinds-of-file)).
-6. Write SOUL.md, IDENTITY.md, USER.md, RULES.md and TOOLS.md from the interview and the files. Start MEMORY.md, today's daily file, and SKILLS.md generated from `skills/`.
+6. Write SOUL.md, IDENTITY.md, USER.md, RULES.md and TOOLS.md from the interview and the files. Start MEMORY.md and today's daily file.
 7. Create one space per client or area your person named, and one resources folder per kind of material, each with its INDEX.md.
 
-Finish your own files before you call setup done. A boot file still holding template guidance is a starter: `grep -n "Template:" *.md` at the top of the workspace must print nothing, and the only braces left are `{unknown: ask}`. Short true versions are enough now; complete TOOLS.md and SKILLS.md after steps 6 and 7.
+Finish your own files before you call setup done. A boot file still holding template guidance is a starter: `grep -n "Template:" *.md` at the top of the workspace must print nothing, and the only braces left are `{unknown: ask}`. Short true versions are enough now; complete TOOLS.md after steps 6 and 7.
 
 "Not allowed" in TOOLS.md lists only what your person really forbids. Never forbid yourself your own settings: an agent that cannot read its bridge settings cannot change its own name, picture or channels.
 

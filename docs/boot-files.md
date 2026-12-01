@@ -19,7 +19,7 @@ Three things follow from the rule:
 | Layer | Files | What they hold | Who owns them |
 |---|---|---|---|
 | Shared method | `WORKSPACE.md`, `OPERATING-MODE.md`, `COMMUNICATION.md` | how every agent works; the same text for every agent | this playbook, changed through [update.md](update.md) |
-| Agent and owner | `SOUL.md`, `IDENTITY.md`, `USER.md`, `RULES.md`, `TOOLS.md`, `MEMORY.md`, `SKILLS.md` | who this agent is, who it serves, its own rules, its tools and its current work | the person and the agent |
+| Agent and owner | `SOUL.md`, `IDENTITY.md`, `USER.md`, `RULES.md`, `TOOLS.md`, `MEMORY.md` | who this agent is, who it serves, its own rules, its tools and its current work | the person and the agent |
 | Engine connection | `AGENTS.md`, `CLAUDE.md` | how the engine receives the files and works in this workspace | set up once per engine |
 
 The daily files in `memory/` are not boot files, since they sit in a folder. Spaces, projects, resources, repositories, dashboards and archives are read only when a task needs them.
@@ -151,17 +151,6 @@ These files belong to one agent and its person. They are never copied to another
 - Who updates it: the nightly harvest rebuilds it whole from the newest daily file ([upkeep.md](upkeep.md)). Whoever writes a daily file outside the harvest rebuilds it too. It is never patched line by line.
 - Quick check: it is under 2,500 characters and not older than the newest daily file.
 - Template: [templates/root/MEMORY.md](../templates/root/MEMORY.md)
-
-### SKILLS.md
-
-- Purpose: a readable index of every skill, grouped by kind, with each skill's full trigger description. The engine has its own list of skills; this index lets the agent and the person see the whole library at once ([skills.md](skills.md)).
-- Layer: agent and owner (generated).
-- Required sections: one group per kind (core, platforms, tools, systems, upkeep, commands, workflows), with one line per skill: its name, then its description exactly as in its `SKILL.md`.
-- Never in it: rules or procedures; shortened descriptions ending in "...".
-- Size: grows with the library, about 150 to 400 bytes per skill. Past about 30 KB, check that the index still earns its place next to the engine's own list.
-- Who updates it: regenerated whenever a skill is created, renamed or retired. Never edited by hand.
-- Quick check: every folder in `skills/` appears exactly once, and no description ends with "...".
-- Template: [templates/root/SKILLS.md](../templates/root/SKILLS.md)
 
 ## Engine connection files
 

@@ -20,7 +20,7 @@ shared method     the same for every agent
 
 agent and owner   one set per agent, never copied
                   SOUL.md, IDENTITY.md, USER.md, RULES.md, TOOLS.md,
-                  MEMORY.md, SKILLS.md, memory/
+                  MEMORY.md, memory/
 
 engine            one small file per engine
                   AGENTS.md (every engine, read by Codex itself),

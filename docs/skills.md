@@ -62,17 +62,16 @@ Every skill lives once, in the workspace's `skills/` folder. Each engine looks f
 
 ## How the agent finds a skill
 
-Three ways work together:
+Two ways work together:
 
-1. The engine's own list. Every skill's name and description is in the agent's context; a matching request opens the skill. This is the main way.
-2. `SKILLS.md`, the readable index at the root. It is a boot file, so the agent sees the whole library at every turn, including skills it would not think of from the current request. It is generated from the skill folders, never edited by hand ([boot-files.md](boot-files.md)).
-3. A pointer line in a boot file: "For X, read skills/<name>/SKILL.md and follow it." This works on every engine. Use it for the few skills that must always load.
+1. The engine's own list. Every skill's name and description is in the agent's context; a matching request opens the skill. This is the main way. Keep no second list of skills in a boot file: the engine's list already shows every skill.
+2. A pointer line in a boot file: "For X, read skills/<name>/SKILL.md and follow it." This works on every engine. Use it for the few skills that must always load.
 
 A skill the person names is a command, not a suggestion: the agent uses that skill, not a substitute. Reading a skill does not create access: a platform skill says how to use a tool, and `TOOLS.md` says whether that tool is connected.
 
 ## Scheduled workflows are wf- skills
 
-A job that runs on a schedule is a `wf-` skill plus one scheduled job, one place to report, the agent in charge of it and a check of its result. The schedule holds one line: "Read skills/wf-<name>/SKILL.md and execute it." All behavior lives in the skill, so changing a workflow means editing one obvious file. A `wf-` skill's description says only "Scheduled workflow. Runs only from its scheduled job; not for conversational use.", so a conversation never starts it by accident. Every report starts with one status icon and ends with a line naming the skill file to edit. The jobs, how to schedule them and the reporting rules are in [upkeep.md](upkeep.md).
+A job that runs on a schedule is a `wf-` skill plus a scheduled job for each of its uses, each with one place to report, the agent in charge of it and a check of its result. Another person, country, format or time for work a skill already does is a new job on that skill, not a new skill. The schedule holds one line: "Read skills/wf-<name>/SKILL.md and execute it." All behavior lives in the skill, so changing a workflow means editing one obvious file. A `wf-` skill's description says only "Scheduled workflow. Runs only from its scheduled job; not for conversational use.", so a conversation never starts it by accident. Every report starts with one status icon and ends with a line naming the skill file to edit. The jobs, how to schedule them and the reporting rules are in [upkeep.md](upkeep.md).
 
 ## Commands are cd- skills
 
@@ -82,7 +81,7 @@ Commands such as save, checkpoint or create project are `cd-` skills the person 
 
 - New skills come from the person. The agent does not propose a new skill each time it notices a pattern; it creates one when the person asks for it or accepts the design.
 - A running skill improves itself through `LEARNINGS.md`, as above.
-- Rename, merge or retire a skill deliberately, and update every place that names it: `SKILLS.md`, schedules, pointer lines. To retire a `wf-` skill, remove its schedule first, so nothing fires at a missing file.
+- Rename, merge or retire a skill deliberately, and update every place that names it: schedules, pointer lines. To retire a `wf-` skill, remove its schedules first, so nothing fires at a missing file. When only one use of a skill ends, remove only that use's job; retire the skill itself when no job or other skill still uses it.
 - A skill from outside is untrusted until inspected. Read it without running it, and install it only with the person's yes ([workspace.md](workspace.md#untrusted-sources)).
 
 Skill Forge is a separate product: a skill that creates, audits, merges and retires skills by this method. It helps once the library grows. The method on this page works without it.

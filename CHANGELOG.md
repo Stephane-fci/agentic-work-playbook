@@ -2,6 +2,23 @@
 
 The guide's version lives in [VERSION](VERSION). Each entry says what changed and why. How a workspace moves from one version to the next is in [docs/update.md](docs/update.md).
 
+## 3.2.0 (December 2026)
+
+The monthly check brought the guide in line with how the author's agents work today.
+
+### Removed
+
+- SKILLS.md is gone. The engine already shows every skill's name and description to the agent, so a second list in a boot file only repeated it and went stale ([docs/skills.md](docs/skills.md), [docs/boot-files.md](docs/boot-files.md)). To update: delete SKILLS.md and the `@SKILLS.md` line in CLAUDE.md, and stop whatever rebuilt it.
+
+### Changed
+
+- One skill can serve several uses, such as two countries or two people: each use is its own scheduled job on the same skill, and ending one use removes only its job ([docs/skills.md](docs/skills.md), [docs/upkeep.md](docs/upkeep.md)). Why: one skill keeps the lessons of every use in one place.
+- With Agent Bridges, a job turn posts only the agent's final answer, so a job's full report must be that answer ([docs/upkeep.md](docs/upkeep.md)).
+- Agent Bridges now looks for engine updates every day by default; the installer's `--update-time` sets another schedule, such as once a week ([adapters/agent-bridges.md](adapters/agent-bridges.md)).
+- The weekly memory reflection rebuilds the board only when it is out of date ([docs/upkeep.md](docs/upkeep.md)).
+- A thread holds a whole piece of work, never a single step. A thread for lasting work stays open; a thread for a one-time job or review closes when it is done ([docs/discord.md](docs/discord.md)).
+- COMMUNICATION.md: a list you already keep comes back first; a reference links to the exact message, not its channel; no private messages at all, and the agent hands a credential to nobody unless the owner asks; no sitting and waiting on helpers; a correction of the person's own draft keeps their wording ([templates/root/COMMUNICATION.md](templates/root/COMMUNICATION.md)).
+
 ## 3.1.0 (November 2026)
 
 The monthly check brought the guide in line with how the author's agents work today.

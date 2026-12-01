@@ -12,6 +12,8 @@ A channel is where a topic is talked about. The project's files hold the truth, 
 
 Side work goes into a thread under its channel, so the main conversation stays short and fast. Name a thread with one emoji and two to four plain words that say what it is about, like "🛒 Stock shown wrong" or "🧾 Invoice layout". No codes, ids or labels such as "Fix:".
 
+A thread holds a whole piece of work, never a single step: if the piece already has a thread, work there. A thread for one lasting part of the work stays open; a thread for a one-time job or a one-time review closes when it is done.
+
 A thread shows in a person's sidebar once they have joined it, and a tag adds them. So when a thread needs a person, tag them in its first message. A review thread always tags the owner.
 
 The owner is a member of every thread where an agent works, including the agent's own side threads and reviews, so no working thread is hidden from them. Membership is not a notification: the agent can add the owner to a thread without a tag. Before it starts or resumes work in a thread, the agent adds the owner if needed and checks that they are a member.

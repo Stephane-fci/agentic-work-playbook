@@ -91,7 +91,7 @@ printf 'Paths such as docs/boot-files.md are pages of the guide.\n'
 
 # ---------------------------------------------------------------- boot files
 section "Boot files (every Markdown file at the top, read at every turn)"
-required_boot="WORKSPACE.md OPERATING-MODE.md COMMUNICATION.md SOUL.md IDENTITY.md USER.md RULES.md TOOLS.md MEMORY.md SKILLS.md"
+required_boot="WORKSPACE.md OPERATING-MODE.md COMMUNICATION.md SOUL.md IDENTITY.md USER.md RULES.md TOOLS.md MEMORY.md"
 engine_files="CLAUDE.md AGENTS.md AGENTS.override.md"
 for name in $required_boot; do
   if [ ! -f "$name" ]; then
@@ -282,7 +282,6 @@ section "Skills"
 if [ -d skills ]; then
   total=0
   ok=0
-  unlisted=""
   for path in skills/*/; do
     name=${path%/}
     name=${name##*/}
@@ -305,18 +304,11 @@ if [ -d skills ]; then
       esac
     fi
     ok=$((ok + 1))
-    if [ -f SKILLS.md ] && ! grep -Fq -- "$name" SKILLS.md; then
-      unlisted="${unlisted:+$unlisted$nl}$name"
-    fi
   done
   if [ "$total" -eq 0 ]; then
     note "skills/ has no skill yet."
   elif [ "$ok" -eq "$total" ]; then
     pass "every skill has a SKILL.md the engine can find ($total)"
-  fi
-  if [ -n "$unlisted" ]; then
-    warn "skills missing from SKILLS.md, the readable index (docs/skills.md):"
-    show_list "$unlisted"
   fi
 else
   note "no skills/ folder to check."

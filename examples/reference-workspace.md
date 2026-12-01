@@ -32,11 +32,10 @@ Thirteen files, about 118 KB in total: past the upper end of the range in [boot 
 | `RULES.md` | 13 KB | the map of agents and servers, the model policy for helpers, project continuity, scheduled jobs, the Discord legend, the owner's boundaries (messages to people, team messages, "urgency is not a go"), the operators' authorization, reliability rules |
 | `TOOLS.md` | 30 KB | servers, where each other agent keeps its own tool map, then one table per domain: Google services, research, AI models, communication, social media, payments, websites, productivity, email marketing, infrastructure, client keys held directly |
 | `MEMORY.md` | 1.5 KB | the live board: about ten active lines and the standing gates |
-| `SKILLS.md` | 30 KB | more than a hundred skills, grouped by kind, each with its full description |
 | `AGENTS.md` | 8 KB | the main agent's engine file |
 | `CLAUDE.md` | 3 KB | the Claude Code operator's engine connection |
 
-Two lessons show in these sizes. `RULES.md` is past the 10 KB line where rules start hiding each other, so it is the next file to trim: a new rule buried among old stories loses. `TOOLS.md` and `SKILLS.md` grow with the work; their detail belongs in each tool's skill, and they keep only the map.
+Two lessons show in these sizes. `RULES.md` is past the 10 KB line where rules start hiding each other, so it is the next file to trim: a new rule buried among old stories loses. `TOOLS.md` grows with the work; its detail belongs in each tool's skill, and it keeps only the map.
 
 ## The folders
 

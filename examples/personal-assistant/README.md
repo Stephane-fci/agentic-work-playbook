@@ -14,7 +14,6 @@ Alex Martin runs Fernway, a small online plant shop, and takes marketing work fo
 - [RULES.md](RULES.md): who decides, approvals and standing permissions, messages to people, jobs, and the Discord legend.
 - [TOOLS.md](TOOLS.md): the machine, the connected tools with where each key is kept, planned tools and forbidden ones.
 - [MEMORY.md](MEMORY.md): the live board on one day.
-- [SKILLS.md](SKILLS.md): a short index of Nora's skills.
 - [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md): the engine connection.
 
 The three shared method files are not copied here. Nora uses [WORKSPACE.md](../../templates/root/WORKSPACE.md), [OPERATING-MODE.md](../../templates/root/OPERATING-MODE.md) and [COMMUNICATION.md](../../templates/root/COMMUNICATION.md) as they are, with the defaults in COMMUNICATION.md unchanged. In a real workspace they sit at the root beside these files, which is why CLAUDE.md imports them.
